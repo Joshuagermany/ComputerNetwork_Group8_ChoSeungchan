@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🚀 Achieving Deterministic Latency and High Reliability in Autonomous Driving Networks</h1>
+  <h1>Achieving Deterministic Latency and High Reliability in Autonomous Driving Networks</h1>
   <p><b>A Technical Deep Dive into TSN, DetNet, and URLLC Integration</b></p>
 </div>
 
@@ -7,7 +7,7 @@ Welcome to the technical blog for **Group 8's Computer Network Project**. In thi
 
 ---
 
-## 🛑 Problem Space: Why "Best-Effort" Isn't Good Enough
+## Problem Space: Why "Best-Effort" Isn't Good Enough
 
 In standard wired or wireless network environments, all packets are treated equally over a best-effort delivery mechanism. When applying these traditional paradigms to an **Autonomous Driving System** or high-speed vehicle platoons, two major problems arise:
 
@@ -16,7 +16,7 @@ In standard wired or wireless network environments, all packets are treated equa
 
 ---
 
-## 🛠️ Solutions Architecture & Mechanisms
+## Solutions Architecture & Mechanisms
 
 To address these vulnerabilities, we engineered a network topology integrating three next-generation protocols.
 
@@ -31,7 +31,7 @@ Wired backbone reliability is extended over the air via **URLLC (5G)**. This ena
 
 ---
 
-## 📊 Simulation Results & Logical Deductions
+## Simulation Results & Logical Deductions
 
 We evaluated the performance of these technologies utilizing detailed network simulations. Below are the key comparisons between the Baseline environment and our TSN/DetNet implementation.
 
@@ -40,10 +40,10 @@ By evaluating the packet statistics, we noticed that applying TSN successfully l
 
 | Metric | Baseline (No Shaping) | TSN Environment | Change Analysis |
 | :--- | :--- | :--- | :--- |
-| **Mean Delay** | 48.22 μs | 11.62 μs | **~75.9% Decrease** 📉 |
-| **Max Delay** | 148.63 μs | 11.62 μs | **~92.2% Decrease** 📉 |
-| **Std. Deviation** | 40.20 μs | 0 μs | **Nearly Eliminated** ✨ |
-| **Jitter Std. Dev.** | 56.67 μs | 0.164 μs | **Nearly Eliminated** ✨ |
+| **Mean Delay** | 48.22 μs | 11.62 μs | **~75.9% Decrease** |
+| **Max Delay** | 148.63 μs | 11.62 μs | **~92.2% Decrease** |
+| **Std. Deviation** | 40.20 μs | 0 μs | **Nearly Eliminated** |
+| **Jitter Std. Dev.** | 56.67 μs | 0.164 μs | **Nearly Eliminated** |
 
 > **Deduction:** The delay for Critical Traffic in TSN was precisely locked to **11.62 μs**. The elimination of jitter confirms that delivery occurs with bounded, guaranteed latency.
 
@@ -52,8 +52,8 @@ In engineering, every optimization has a trade-off. To guarantee the success of 
 
 | Metric | Baseline | TSN Environment | Impact |
 | :--- | :--- | :--- | :--- |
-| **Mean Delay** | 333.80 μs | 368.56 μs | Increased 📈 |
-| **Max Delay** | 1,407.07 μs | 1,557.05 μs | Increased 📈 |
+| **Mean Delay** | 333.80 μs | 368.56 μs | Increased |
+| **Max Delay** | 1,407.07 μs | 1,557.05 μs | Increased |
 
 > **Trade-off Analysis:** By dedicating strict time slots for Critical Traffic, Background Traffic is constrained. However, for a vehicle's local topology, delaying non-essential data (like infotainment streams) to guarantee the delivery of emergency braking commands is an undeniable necessity.
 
@@ -65,7 +65,7 @@ A highly critical environment must survive hardware failures. We simulated a pat
 
 ---
 
-## 🎬 Simulation Demonstrations
+## Simulation Demonstrations
 
 The visual representation of our experiments has been recorded. Click the links below to view the behavior of the network and the autonomous vehicles under various scenarios:
 
@@ -76,7 +76,7 @@ The visual representation of our experiments has been recorded. Click the links 
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
 Our project conclusively proves a functional division of control for building ultra-reliable systems:
 1. **In-Vehicle TSN:** Focuses on minimizing latency and stabilizing jitter for immediate sensor-to-actuator control loops.
